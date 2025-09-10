@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Beer Adviser</string>
+    <string name="find_beer">Find Beer!</string>
+    <string name="find_shipping">Find Shipping!</string>
+    <string name="brands">No beers selected</string>
+    <string name="shipping_types">No shipping selected</string>
+
+    <string-array name="beer_colors">
+        <item>light</item>
+        <item>amber</item>
+        <item>brown</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="shipping_categories">
+        <item>sobres</item>
+        <item>paquetes</item>
+        <item>documentos</item>
+        <item>electrónicos</item>
+    </string-array>
+</resources>
